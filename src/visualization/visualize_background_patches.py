@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 
 
 # File/Folder Paths
-PROJECT_ROOT = Path(__file__).resolve().parents[0]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 PATCH_DIR = (PROJECT_ROOT/"data"/"SSDD"/"background_patches")
 METADATA_FILE = PATCH_DIR / "metadata.csv"
 

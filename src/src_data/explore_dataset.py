@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import Counter
 
 # File/Folder Paths
-PROJECT_ROOT = Path(__file__).resolve().parents[0]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 ANNOTATION_FILE = (PROJECT_ROOT/"data"/"SSDD"/"annotations"/"train.json")
 
 
